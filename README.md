@@ -11,6 +11,10 @@ Nothing is removed or changed until you click.</p>
 
 ---
 
+<!-- whats-new -->
+**What's new in 3.0.8:** Justin Shield now checks Malwarebytes findings itself and shows its evidence, so you can dismiss what's really over with one click. Every "Needs your attention" item can be fixed from the app, clears itself once it's verified fixed, and is listed under Resolved with how it was confirmed. Anything it can't call goes to the AI agent as a case. You can also trust whole programs you know are safe. [All versions and what changed](../../releases)
+<!-- /whats-new -->
+
 ![Justin Shield overview](screenshots/09-overview.png)
 
 ## What it does
@@ -18,7 +22,10 @@ Nothing is removed or changed until you click.</p>
 | | |
 |---|---|
 | **Crisis Center** | Every recommended recovery step after an infection, one screen at a time, with a Next button so you don't get lost. Each step is checked on your PC, with "do it for me" buttons and the research behind it. |
-| **AI agents** | Every alert becomes a case. An AI analyst gathers evidence and gives a verdict. It only acts alone on clear threats (scanner or threat-list detection, not validly signed), and everything it removes can be restored. |
+| **AI agents** | Every alert becomes a case. An AI analyst gathers evidence and gives a verdict. It only acts alone on clear threats (scanner or threat-list detection, not validly signed), and everything it removes can be restored. Anything Justin Shield can't call by itself goes to the agent, and while the agent has the case you aren't asked about it again unless it needs your decision. |
+| **Needs your attention** | Every item has a fix button. Once a fix is verified, the item clears itself and moves to **Resolved**, with how it was confirmed. If something doesn't clear, Justin Shield looks into why, for example a startup entry that keeps bringing it back. |
+| **A second opinion on Malwarebytes** | Justin Shield checks each Malwarebytes finding itself: is the file still there, was every attempt blocked, is the program the genuine signed one, has anything happened since. It shows that evidence and offers **Dismiss** only when the facts say it's over. Malwarebytes itself is never changed. |
+| **Allowed list** | Keep a file you trust, or a whole program you know is safe (matched by its maker's digital signature), with a smart search to find it. It warns you if the program changes maker or another security tool flags it. |
 | **Breach map** | Follows every path an info-stealer could use: saved passwords, cookies, cards, crypto wallets, app sign-ins, Wi-Fi keys. It runs 10 checks for anything left behind to get back in, and clears items by itself once you've dealt with them. |
 | **Exposed accounts** | An encrypted list of every site whose login was saved on the PC, sorted by importance, with progress you can mark. It can clear saved browser passwords for you. |
 | **Protects itself** | Admin-only lock, encrypted private data, and a tamper check. |
@@ -51,6 +58,14 @@ On first start you choose one (you can change it later):
 3. **Windows will say "Windows protected your PC".** Justin Shield isn't code-signed yet, so Windows doesn't recognise it. Click **More info → Run anyway**. To check the file first, upload the zip to [virustotal.com](https://www.virustotal.com) yourself, and compare its SHA-256 with the one in the release notes.
 4. Click **Yes** when Windows asks for administrator rights. Justin Shield needs them to stop programs and quarantine files.
 5. Read and agree to the terms, then pick your AI helper.
+
+## How updates work
+
+- Justin Shield checks for new versions by itself and tells you when one is ready. To install it, open **Updates & settings** and click **Update now**.
+- The download is checked against the SHA-256 published with the release before anything is installed. If any step fails, nothing changes and you stay on your current version.
+- **Your data and settings stay as they are**: Quarantine, your Allowed list, the Activity log and your AI helper choice.
+- Changed your mind? **Updates & settings → Go back to** the previous version.
+- What changed in each version is in the [release notes](../../releases). Only the 3 newest versions are kept on the Releases page.
 
 ## What it can't do
 
