@@ -12,7 +12,7 @@ Nothing is removed or changed until you click.</p>
 ---
 
 <!-- whats-new -->
-**What's new in 3.0.8:** Justin Shield now checks Malwarebytes findings itself and shows its evidence, so you can dismiss what's really over with one click. Every "Needs your attention" item can be fixed from the app, clears itself once it's verified fixed, and is listed under Resolved with how it was confirmed. Anything it can't call goes to the AI agent as a case. You can also trust whole programs you know are safe. [All versions and what changed](../../releases)
+**What's new in 3.0.8:** Justin Shield now checks Malwarebytes findings itself and shows its evidence, so you can dismiss what is really over with one click. Every Needs your attention item can be fixed from the app, clears itself once verified fixed, and is listed under Resolved. Anything it cannot call goes to the AI agent as a case. You can also trust whole programs you know are safe. [All versions and what changed](../../releases)
 <!-- /whats-new -->
 
 ![Justin Shield overview](screenshots/09-overview.png)
