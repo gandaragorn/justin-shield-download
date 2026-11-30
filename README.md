@@ -12,7 +12,7 @@ Nothing is removed or changed until you click.</p>
 ---
 
 <!-- whats-new -->
-**What's new in 3.0.8:** Justin Shield now checks Malwarebytes findings itself and shows its evidence, so you can dismiss what is really over with one click. Every Needs your attention item can be fixed from the app, clears itself once verified fixed, and is listed under Resolved. Anything it cannot call goes to the AI agent as a case. You can also trust whole programs you know are safe. [All versions and what changed](../../releases)
+**What's new in 3.0.9:** Watch and report instead: in the Crisis Center you can now have Justin Shield watch your home Wi-Fi for new devices, your crypto wallets for money leaving, and your browser files for other programs, instead of changing or removing things. Files hidden in folders locked by malware are no longer called already gone. Look it up on the web now answers in the app, and unclear AI agent cases can be kept under watch. [All versions and what changed](../../releases)
 <!-- /whats-new -->
 
 ![Justin Shield overview](screenshots/09-overview.png)
