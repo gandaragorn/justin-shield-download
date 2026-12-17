@@ -24,11 +24,12 @@ Nothing is removed or changed until you click.</p>
 | **Crisis Center** | Every recommended recovery step after an infection, one screen at a time, with a Next button so you don't get lost. Each step is checked on your PC, with "do it for me" buttons and the research behind it. Rather not change a password or remove something? **Watch & report instead**: it watches your home Wi-Fi for new devices, your crypto wallets' public addresses for money leaving, and your browser's private files for other programs reaching for them, and tells you straight away. Steps a PC can't watch say so plainly and get a weekly reminder with each account's activity page. |
 | **AI agents** | Every alert becomes a case. An AI analyst gathers evidence and gives a verdict. It only acts alone on clear threats (scanner or threat-list detection, not validly signed), and everything it removes can be restored. Anything Justin Shield can't call by itself goes to the agent, and while the agent has the case you aren't asked about it again unless it needs your decision. | Unclear cases can be filed under **Keep watching it**: the agent re-checks them every few hours and only tells you if they turn out harmful. |
 | **Needs your attention** | Every item has a fix button. Once a fix is verified, the item clears itself and moves to **Resolved**, with how it was confirmed. If something doesn't clear, Justin Shield looks into why, for example a startup entry that keeps bringing it back. |
-| **A second opinion on Malwarebytes** | Justin Shield checks each Malwarebytes finding itself: is the file still there, was every attempt blocked, is the program the genuine signed one, has anything happened since. It shows that evidence and offers **Dismiss** only when the facts say it's over. Malwarebytes itself is never changed. | **Look it up on the web** has Claude check independent sources and answer right in the app. It also finds files that malware hides by locking their folder, instead of calling them gone. |
+| **A second opinion on Malwarebytes** | Justin Shield checks each Malwarebytes finding itself: is the file still there, was every attempt blocked, is the program the genuine signed one, has anything happened since. It shows that evidence and offers **Dismiss** only when the facts say it's over. Malwarebytes itself is never changed. | **Look it up on the web** has Claude or Gemini check independent sources and answer right in the app. It also finds files that malware hides by locking their folder, instead of calling them gone. |
 | **Allowed list** | Keep a file you trust, or a whole program you know is safe (matched by its maker's digital signature), with a smart search to find it. It warns you if the program changes maker or another security tool flags it. |
 | **Breach map** | Follows every path an info-stealer could use: saved passwords, cookies, cards, crypto wallets, app sign-ins, Wi-Fi keys. It runs 10 checks for anything left behind to get back in, and clears items by itself once you've dealt with them. |
 | **Exposed accounts** | An encrypted list of every site whose login was saved on the PC, sorted by importance, with progress you can mark. It can clear saved browser passwords for you. |
 | **Protects itself** | Admin-only lock, encrypted private data, and a tamper check. |
+| **Local AI safety (optional protection)** | Checks the AI programs on your PC for known holes and risky settings. You can also turn on automatic protection, and add a decoy folder of fake passwords and wallets that catches programs snooping for real ones. Both stay off until you say yes. |
 | **A receipt for everything** | Every removal and change is listed with a Restore button where possible. |
 | **Scanners** | ClamAV, YARA rules and public threat lists, plus a live monitor. It can also read what Windows Defender and Malwarebytes already found. |
 
@@ -45,8 +46,9 @@ Nothing is removed or changed until you click.</p>
 
 On first start you choose one (you can change it later):
 
-- **Claude (best).** Explains findings, researches threats on the web, runs the AI agents. Needs [Claude Code](https://claude.com/claude-code) installed and signed in on your PC. The details of a finding are sent to Anthropic to be analysed.
-- **Free AI on this PC.** Open source (Ollama + Qwen3), private, and works offline: nothing leaves your PC. It explains findings and judges alerts under stricter rules, but can't search the web. It's a one-click setup (about 5 GB download) and needs 8 GB of memory or more.
+- **Free AI on this PC (no account, no subscription).** Open source (Ollama + Qwen3), private, and works offline: nothing leaves your PC. It explains findings and judges alerts under stricter rules, but can't search the web. It's a one-click setup (about 5 GB download) and needs 8 GB of memory or more.
+- **Claude (the most capable).** Explains findings, researches threats on the web, runs the AI agents. Needs [Claude Code](https://claude.com/claude-code) installed and signed in on your PC, which usually means a paid Claude plan. The details of a finding are sent to Anthropic to be analysed.
+- **Gemini.** Google's AI, with your own API key from Google AI Studio. Explains findings, researches threats on the web, runs the AI agents. The details of a finding are sent to Google; with a free key, Google may use them to improve its products.
 - **No AI.** Scanners, live monitor, guide and checklists only.
 
 ## How to install
@@ -65,7 +67,7 @@ On first start you choose one (you can change it later):
 - The download is checked against the SHA-256 published with the release before anything is installed. If any step fails, nothing changes and you stay on your current version.
 - **Your data and settings stay as they are**: Quarantine, your Allowed list, the Activity log and your AI helper choice.
 - Changed your mind? **Updates & settings → Go back to** the previous version.
-- What changed in each version is in the [release notes](../../releases). Only the 3 newest versions are kept on the Releases page.
+- What changed in each version is in the [release notes](../../releases). Older versions stay on the Releases page for a while.
 
 ## What it can't do
 
@@ -79,4 +81,4 @@ On first start you choose one (you can change it later):
 - **Pay what you want, including $0.** If Justin Shield helped you, you can support it on **[Ko-fi ☕](https://ko-fi.com/justin55287)**. Payments are voluntary and **not refundable**. Paying doesn't unlock anything extra.
 - Provided **as-is, with no warranty**. You must agree to the [terms](TERMS.txt) on first start. Governed by New York law.
 - Uses open-source parts under their own licenses: see [THIRD-PARTY.txt](THIRD-PARTY.txt).
-- Not affiliated with or endorsed by Microsoft, Malwarebytes, Anthropic, Ollama or Alibaba (Qwen). Product names are trademarks of their owners.
+- Not affiliated with or endorsed by Microsoft, Malwarebytes, Anthropic, Google, Ollama or Alibaba (Qwen). Product names are trademarks of their owners.
