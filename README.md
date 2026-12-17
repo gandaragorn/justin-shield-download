@@ -12,7 +12,7 @@ Nothing is removed or changed until you click.</p>
 ---
 
 <!-- whats-new -->
-**What's new in 3.0.9:** Watch and report instead: in the Crisis Center you can now have Justin Shield watch your home Wi-Fi for new devices, your crypto wallets for money leaving, and your browser files for other programs, instead of changing or removing things. Files hidden in folders locked by malware are no longer called already gone. Look it up on the web now answers in the app, and unclear AI agent cases can be kept under watch. [All versions and what changed](../../releases)
+**What's new in 3.2.0:** Works for everyone, with or without a paid AI: the free, private AI on your own PC is now the first choice, and Gemini is a new option next to Claude. The new Local AI safety page checks the AI programs on your PC. Optional automatic protection and a decoy folder catch programs going after passwords or wallets (both stay off until you turn them on). New alerts for unusual behavior and sudden mass file changes. The Overview now opens even if the Windows Startup folder is missing. The terms changed slightly to cover Gemini and automatic protection, so you will be asked to agree again. [All versions and what changed](../../releases)
 <!-- /whats-new -->
 
 ![Justin Shield overview](screenshots/09-overview.png)
